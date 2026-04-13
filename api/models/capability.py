@@ -4,6 +4,7 @@ from sqlalchemy.dialects.postgresql import UUID, JSONB
 from sqlalchemy.orm import relationship
 from api.database import Base
 
+
 class Capability(Base):
     __tablename__ = "capabilities"
 
@@ -12,6 +13,6 @@ class Capability(Base):
     task_type = Column(String, nullable=False)
     cost = Column(Numeric(12, 4), nullable=False)
     description = Column(Text)
-    meta = Column(JSONB, server_default='{}')
+    meta = Column(JSONB, server_default="{}")
 
-    agent = relationship("Agent", backref="capabilities")
+    agent = relationship("Agent", back_populates="capabilities")

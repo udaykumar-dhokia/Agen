@@ -429,10 +429,10 @@ GET    /platform/stats               Operator dashboard stats
 
 | Day | Milestone | Done |
 |---|---|---|
-| 1 | DB schema migrated, API key auth, health check | ☐ |
-| 2 | Agent register + balance + ledger transactions | ☐ |
-| 3 | Full task lifecycle (request → escrow → settle → refund) | ☐ |
-| 4 | SDK: `@agent.handles` + `agent.request_task` working | ☐ |
+| 1 | DB schema migrated, API key auth, health check | ✅ |
+| 2 | Agent register + balance + ledger transactions | ✅ |
+| 3 | Full task lifecycle (request → escrow → settle → refund) | ✅ |
+| 4 | SDK: `@agent.handles` + `agent.request_task` working | ✅ |
 | 5 | Dashboard: agents, tasks, balances visible | ☐ |
 | 6 | Tests passing, rate limits, webhook signatures | ☐ |
 | 7 | Deployed, demo agents running, end-to-end demo done | ☐ |
